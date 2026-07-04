@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pixiv Novel Search"
+  short_description: "Search, filter, summarize Pixiv novels"
+  default_prompt: "Use $pixiv-novel-search to search Pixiv novels by keyword, filter tags, summarize results, and find related works for a selected novel."
